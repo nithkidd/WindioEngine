@@ -1,0 +1,57 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WindioEngine.Audio", "src\WindioEngine.Audio\WindioEngine.Audio.csproj", "{AA615D09-8FE9-DA48-7077-B79E297E40FC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WindioEngine.Service", "src\WindioEngine.Service\WindioEngine.Service.csproj", "{3D6178BA-2F8A-4CE9-A923-0B6487730B30}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{296EC32C-B343-4D6B-BF6E-B5B219DB8A86}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindioEngine.Contracts", "src\WindioEngine.Contracts\WindioEngine.Contracts.csproj", "{BDC329CC-3B01-47B4-A3BF-FB9048C0929D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindioEngine.Tray", "src\WindioEngine.Tray\WindioEngine.Tray.csproj", "{3B97C1A1-55E8-4F09-B7AF-99434ACA1965}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0FBA4CCF-0856-4A20-94B8-658D860597AA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindioEngine.Audio.Tests", "tests\WindioEngine.Audio.Tests\WindioEngine.Audio.Tests.csproj", "{715DBBC8-C260-44BD-A92C-317B9807BB1D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AA615D09-8FE9-DA48-7077-B79E297E40FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA615D09-8FE9-DA48-7077-B79E297E40FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA615D09-8FE9-DA48-7077-B79E297E40FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA615D09-8FE9-DA48-7077-B79E297E40FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D6178BA-2F8A-4CE9-A923-0B6487730B30}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D6178BA-2F8A-4CE9-A923-0B6487730B30}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D6178BA-2F8A-4CE9-A923-0B6487730B30}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D6178BA-2F8A-4CE9-A923-0B6487730B30}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BDC329CC-3B01-47B4-A3BF-FB9048C0929D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDC329CC-3B01-47B4-A3BF-FB9048C0929D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDC329CC-3B01-47B4-A3BF-FB9048C0929D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDC329CC-3B01-47B4-A3BF-FB9048C0929D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3B97C1A1-55E8-4F09-B7AF-99434ACA1965}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B97C1A1-55E8-4F09-B7AF-99434ACA1965}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B97C1A1-55E8-4F09-B7AF-99434ACA1965}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B97C1A1-55E8-4F09-B7AF-99434ACA1965}.Release|Any CPU.Build.0 = Release|Any CPU
+		{715DBBC8-C260-44BD-A92C-317B9807BB1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{715DBBC8-C260-44BD-A92C-317B9807BB1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{715DBBC8-C260-44BD-A92C-317B9807BB1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{715DBBC8-C260-44BD-A92C-317B9807BB1D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {090C3E38-74B4-4C30-AB46-E23BB61E55CC}
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BDC329CC-3B01-47B4-A3BF-FB9048C0929D} = {296EC32C-B343-4D6B-BF6E-B5B219DB8A86}
+		{3B97C1A1-55E8-4F09-B7AF-99434ACA1965} = {296EC32C-B343-4D6B-BF6E-B5B219DB8A86}
+		{715DBBC8-C260-44BD-A92C-317B9807BB1D} = {0FBA4CCF-0856-4A20-94B8-658D860597AA}
+	EndGlobalSection
+EndGlobal

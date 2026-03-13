@@ -1,0 +1,27 @@
+# Build outputs
+bin/
+obj/
+out/
+artifacts/
+TestResults/
+
+# Visual Studio / Rider / VS Code
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+.vscode/
+
+# Local SDK/config noise
+UpgradeLog*.htm
+Backup/
+
+# OS / tooling noise
+Thumbs.db
+Desktop.ini
+*.log
+
+# Generated engine config during local runs
+windio.engine.json
